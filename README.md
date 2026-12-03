@@ -1,6 +1,5 @@
 # Swiggy-Food-Delivery-Data-Analysis
 Exploratory data analysis of Swiggy food delivery data using Python.
-# Swiggy Food Delivery Data Analysis
 
 ## Project Overview
 This project explores food delivery data to understand customer ordering patterns, restaurant performance, food category preferences, and delivery performance.
